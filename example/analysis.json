@@ -1,0 +1,948 @@
+{
+  "match_id": "OFFBALL-SIM-REALISTIC-001",
+  "length_m": 40.0,
+  "width_m": 20.0,
+  "rows": 14400,
+  "players": [
+    {
+      "player_id": "P01",
+      "team": "蓝队",
+      "jersey_number": "1",
+      "distance_m": 647.94,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.6479,
+      "distance_change_pct": -16.11,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 352.35,
+          "avg_kmh": 0.7047,
+          "peak_kmh": 4.22,
+          "peak_start_s": 1545.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            7.14,
+            2.0
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 295.59,
+          "avg_kmh": 0.5912,
+          "peak_kmh": 5.68,
+          "peak_start_s": 505.0,
+          "missing_speed": 4,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            7.11,
+            2.0
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P02",
+      "team": "蓝队",
+      "jersey_number": "2",
+      "distance_m": 611.03,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.611,
+      "distance_change_pct": -24.97,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 349.11,
+          "avg_kmh": 0.6982,
+          "peak_kmh": 4.43,
+          "peak_start_s": 1220.0,
+          "missing_speed": 2,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            7.08,
+            5.96
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 261.92,
+          "avg_kmh": 0.5238,
+          "peak_kmh": 3.81,
+          "peak_start_s": 1710.0,
+          "missing_speed": 2,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            6.84,
+            6.01
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P03",
+      "team": "蓝队",
+      "jersey_number": "3",
+      "distance_m": 668.46,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.6685,
+      "distance_change_pct": -31.36,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 396.38,
+          "avg_kmh": 0.7928,
+          "peak_kmh": 3.87,
+          "peak_start_s": 1615.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            7.2,
+            9.94
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 272.08,
+          "avg_kmh": 0.5442,
+          "peak_kmh": 3.47,
+          "peak_start_s": 1710.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            6.91,
+            9.94
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P04",
+      "team": "蓝队",
+      "jersey_number": "4",
+      "distance_m": 603.17,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.6032,
+      "distance_change_pct": -1.52,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 303.89,
+          "avg_kmh": 0.6078,
+          "peak_kmh": 4.22,
+          "peak_start_s": 1670.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            6.95,
+            13.89
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 299.28,
+          "avg_kmh": 0.5986,
+          "peak_kmh": 6.47,
+          "peak_start_s": 125.0,
+          "missing_speed": 2,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            6.82,
+            13.97
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P05",
+      "team": "蓝队",
+      "jersey_number": "5",
+      "distance_m": 537.77,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.5378,
+      "distance_change_pct": 18.96,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 245.6,
+          "avg_kmh": 0.4912,
+          "peak_kmh": 3.32,
+          "peak_start_s": 1365.0,
+          "missing_speed": 2,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            7.16,
+            17.91
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 292.17,
+          "avg_kmh": 0.5843,
+          "peak_kmh": 5.32,
+          "peak_start_s": 1755.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            7.04,
+            17.9
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P06",
+      "team": "蓝队",
+      "jersey_number": "6",
+      "distance_m": 556.38,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.5564,
+      "distance_change_pct": -9.98,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 292.8,
+          "avg_kmh": 0.5856,
+          "peak_kmh": 4.8,
+          "peak_start_s": 560.0,
+          "missing_speed": 2,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            11.09,
+            1.93
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 263.58,
+          "avg_kmh": 0.5272,
+          "peak_kmh": 6.8,
+          "peak_start_s": 1300.0,
+          "missing_speed": 2,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            10.89,
+            2.05
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P07",
+      "team": "蓝队",
+      "jersey_number": "7",
+      "distance_m": 686.98,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.687,
+      "distance_change_pct": -40.64,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 431.08,
+          "avg_kmh": 0.8622,
+          "peak_kmh": 5.14,
+          "peak_start_s": 600.0,
+          "missing_speed": 6,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            11.08,
+            5.92
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 255.9,
+          "avg_kmh": 0.5118,
+          "peak_kmh": 3.09,
+          "peak_start_s": 1795.0,
+          "missing_speed": 6,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            10.81,
+            5.97
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P08",
+      "team": "蓝队",
+      "jersey_number": "8",
+      "distance_m": 667.49,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.6675,
+      "distance_change_pct": -5.88,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 343.86,
+          "avg_kmh": 0.6877,
+          "peak_kmh": 4.08,
+          "peak_start_s": 995.0,
+          "missing_speed": 2,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            10.91,
+            9.9
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 323.63,
+          "avg_kmh": 0.6473,
+          "peak_kmh": 4.99,
+          "peak_start_s": 275.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            10.91,
+            9.98
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P09",
+      "team": "蓝队",
+      "jersey_number": "9",
+      "distance_m": 584.34,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.5843,
+      "distance_change_pct": -2.13,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 295.32,
+          "avg_kmh": 0.5906,
+          "peak_kmh": 1.72,
+          "peak_start_s": 265.0,
+          "missing_speed": 2,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            10.93,
+            14.0
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 289.02,
+          "avg_kmh": 0.578,
+          "peak_kmh": 4.48,
+          "peak_start_s": 785.0,
+          "missing_speed": 3,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            11.08,
+            13.94
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P10",
+      "team": "蓝队",
+      "jersey_number": "10",
+      "distance_m": 530.79,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.5308,
+      "distance_change_pct": -18.44,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 292.35,
+          "avg_kmh": 0.5847,
+          "peak_kmh": 4.12,
+          "peak_start_s": 1405.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            11.16,
+            17.97
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 238.44,
+          "avg_kmh": 0.4769,
+          "peak_kmh": 4.72,
+          "peak_start_s": 1360.0,
+          "missing_speed": 3,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            11.01,
+            17.91
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P11",
+      "team": "红队",
+      "jersey_number": "11",
+      "distance_m": 459.86,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.4599,
+      "distance_change_pct": -22.61,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 259.23,
+          "avg_kmh": 0.5185,
+          "peak_kmh": 5.67,
+          "peak_start_s": 1340.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            33.01,
+            2.03
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 200.63,
+          "avg_kmh": 0.4013,
+          "peak_kmh": 2.95,
+          "peak_start_s": 280.0,
+          "missing_speed": 0,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            33.17,
+            1.9
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P12",
+      "team": "红队",
+      "jersey_number": "12",
+      "distance_m": 680.51,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.6805,
+      "distance_change_pct": -27.03,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 393.42,
+          "avg_kmh": 0.7868,
+          "peak_kmh": 8.72,
+          "peak_start_s": 1465.0,
+          "missing_speed": 0,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            33.03,
+            6.01
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 287.09,
+          "avg_kmh": 0.5742,
+          "peak_kmh": 4.59,
+          "peak_start_s": 1105.0,
+          "missing_speed": 2,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            32.98,
+            5.91
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P13",
+      "team": "红队",
+      "jersey_number": "13",
+      "distance_m": 625.72,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.6257,
+      "distance_change_pct": -28.49,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 364.83,
+          "avg_kmh": 0.7297,
+          "peak_kmh": 4.7,
+          "peak_start_s": 655.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            33.04,
+            10.0
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 260.89,
+          "avg_kmh": 0.5218,
+          "peak_kmh": 4.43,
+          "peak_start_s": 1140.0,
+          "missing_speed": 0,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            33.15,
+            9.93
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P14",
+      "team": "红队",
+      "jersey_number": "14",
+      "distance_m": 575.14,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.5751,
+      "distance_change_pct": -11.69,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 305.42,
+          "avg_kmh": 0.6108,
+          "peak_kmh": 4.3,
+          "peak_start_s": 370.0,
+          "missing_speed": 6,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            32.87,
+            13.89
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 269.72,
+          "avg_kmh": 0.5394,
+          "peak_kmh": 4.22,
+          "peak_start_s": 1240.0,
+          "missing_speed": 0,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            32.92,
+            13.95
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P15",
+      "team": "红队",
+      "jersey_number": "15",
+      "distance_m": 721.92,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.7219,
+      "distance_change_pct": -7.04,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 374.13,
+          "avg_kmh": 0.7483,
+          "peak_kmh": 4.29,
+          "peak_start_s": 1730.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            32.92,
+            17.91
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 347.79,
+          "avg_kmh": 0.6956,
+          "peak_kmh": 4.39,
+          "peak_start_s": 1145.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            33.14,
+            17.91
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P16",
+      "team": "红队",
+      "jersey_number": "16",
+      "distance_m": 555.2,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.5552,
+      "distance_change_pct": -14.87,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 299.9,
+          "avg_kmh": 0.5998,
+          "peak_kmh": 4.97,
+          "peak_start_s": 690.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            28.84,
+            1.99
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 255.3,
+          "avg_kmh": 0.5106,
+          "peak_kmh": 4.32,
+          "peak_start_s": 685.0,
+          "missing_speed": 2,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            28.94,
+            2.05
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P17",
+      "team": "红队",
+      "jersey_number": "17",
+      "distance_m": 673.55,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.6735,
+      "distance_change_pct": -10.22,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 354.92,
+          "avg_kmh": 0.7098,
+          "peak_kmh": 6.03,
+          "peak_start_s": 1440.0,
+          "missing_speed": 3,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            29.03,
+            5.92
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 318.63,
+          "avg_kmh": 0.6373,
+          "peak_kmh": 4.74,
+          "peak_start_s": 325.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            28.93,
+            5.95
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P18",
+      "team": "红队",
+      "jersey_number": "18",
+      "distance_m": 553.43,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.5534,
+      "distance_change_pct": 0.27,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 276.34,
+          "avg_kmh": 0.5527,
+          "peak_kmh": 4.64,
+          "peak_start_s": 410.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            28.85,
+            9.98
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 277.09,
+          "avg_kmh": 0.5542,
+          "peak_kmh": 5.55,
+          "peak_start_s": 0.0,
+          "missing_speed": 2,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            29.04,
+            10.02
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P19",
+      "team": "红队",
+      "jersey_number": "19",
+      "distance_m": 610.68,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.6107,
+      "distance_change_pct": -14.55,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 329.29,
+          "avg_kmh": 0.6586,
+          "peak_kmh": 5.26,
+          "peak_start_s": 1030.0,
+          "missing_speed": 0,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            28.91,
+            13.94
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 281.39,
+          "avg_kmh": 0.5628,
+          "peak_kmh": 5.26,
+          "peak_start_s": 235.0,
+          "missing_speed": 3,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            28.87,
+            13.92
+          ]
+        }
+      ]
+    },
+    {
+      "player_id": "P20",
+      "team": "红队",
+      "jersey_number": "20",
+      "distance_m": 630.83,
+      "duration_s": 3600.0,
+      "avg_kmh": 0.6308,
+      "distance_change_pct": 31.91,
+      "halves": [
+        {
+          "half": 1,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 272.01,
+          "avg_kmh": 0.544,
+          "peak_kmh": 3.07,
+          "peak_start_s": 95.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            28.88,
+            17.96
+          ]
+        },
+        {
+          "half": 2,
+          "samples": 360,
+          "start_s": 0.0,
+          "end_s": 1800.0,
+          "duration_s": 1800.0,
+          "distance_m": 358.82,
+          "avg_kmh": 0.7176,
+          "peak_kmh": 5.52,
+          "peak_start_s": 1520.0,
+          "missing_speed": 1,
+          "gaps": 0,
+          "sprint_bouts": 0,
+          "center_m": [
+            29.06,
+            17.9
+          ]
+        }
+      ]
+    }
+  ]
+}
